@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_XPDUSD_Palladium_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_XPDUSD_Palladium_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 10067,
+  "row_count": 11471,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 18
   },
   "last_candle": {
-    "time": 1796912580,
-    "Time": "2026-12-10T14:23:00.000000000Z",
-    "open": 931.618,
-    "high": 931.864,
-    "low": 930.386,
-    "close": 930.878,
-    "volume": 71
+    "time": 1797001500,
+    "Time": "2026-12-11T15:05:00.000000000Z",
+    "open": 910.714,
+    "high": 911.206,
+    "low": 909.974,
+    "close": 910.22,
+    "volume": 101
   },
   "csv_file": "OANDA_XPDUSD_Palladium_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 10067,
+  "csv_row_count": 11471,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 18
   },
   "csv_last_candle": {
-    "time": 1796912580,
-    "Time": "2026-12-10T14:23:00.000000000Z",
-    "open": 931.618,
-    "high": 931.864,
-    "low": 930.386,
-    "close": 930.878,
-    "volume": 71
+    "time": 1797001500,
+    "Time": "2026-12-11T15:05:00.000000000Z",
+    "open": 910.714,
+    "high": 911.206,
+    "low": 909.974,
+    "close": 910.22,
+    "volume": 101
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-10T14:24:53.000000000Z",
-  "generated_at": "2026-12-10T14:24:53.000000000Z",
+  "verified_at": "2026-12-11T15:06:50.000000000Z",
+  "generated_at": "2026-12-11T15:06:50.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-09T11:04:00Z",
-        "to": "2026-12-10T14:24:00Z",
+        "from": "2026-12-10T14:18:00Z",
+        "to": "2026-12-11T15:06:00Z",
         "code": 200,
         "msg": "OK"
       }
